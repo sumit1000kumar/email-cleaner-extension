@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Email Cleaner",
+  "version": "1.0",
+  "description": "Delete all emails from specified senders in one click.",
+  "permissions": [
+    "identity",
+    "identity.email",
+    "storage"
+  ],
+  "oauth2": {
+    "client_id": "75847483587-rk0cpfdnkmv0accvpj4biepmfgv6gafg.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/gmail.modify",
+      "https://www.googleapis.com/auth/userinfo.email"
+    ]
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": [
+    "https://www.googleapis.com/"
+  ]
+}
